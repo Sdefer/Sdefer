@@ -44,13 +44,13 @@
 <!-- PROJECT:START -->
 
 -   [Mon site web ](https://stanleydefer.fr/)
--   [Création de mon portfolio ](https://github.com/Zlastaneur/Portfolio)
--   [Création d'un réseau social d'entreprise ](https://github.com/Zlastaneur/StanleyDefer_7_04072021)
--   [Construction d'une API](https://github.com/Zlastaneur/StanleyDefer_6_01062021)
--   [Création d'un site e-commerce (JS + API) ](https://zlastaneur.github.io/StanleyDefer_5_16032021/)
--   Optimisation d'un site web [Avant](https://zlastaneur.github.io/StanleyDefer_4_12022021/beforeChanges/) et [Après](https://zlastaneur.github.io/StanleyDefer_4_12022021/afterChanges/)
--   [Intégration responsive d'une maquette avec animations css](https://zlastaneur.github.io/StanleyDefer_3_27012021/)
--   [Intégration responsive d'une maquette](https://zlastaneur.github.io/StanleyDefer_2_03122020/)
+-   [Création de mon portfolio ](https://github.com/Sdefer/Portfolio)
+-   [Création d'un réseau social d'entreprise ](https://github.com/Sdefer/StanleyDefer_7_04072021)
+-   [Construction d'une API](https://github.com/Sdefer/StanleyDefer_6_01062021)
+-   [Création d'un site e-commerce (JS + API) ](https://Sdefer.github.io/StanleyDefer_5_16032021/)
+-   Optimisation d'un site web [Avant](https://Sdefer.github.io/StanleyDefer_4_12022021/beforeChanges/) et [Après](https://Sdefer.github.io/StanleyDefer_4_12022021/afterChanges/)
+-   [Intégration responsive d'une maquette avec animations css](https://Sdefer.github.io/StanleyDefer_3_27012021/)
+-   [Intégration responsive d'une maquette](https://Sdefer.github.io/StanleyDefer_2_03122020/)
 
 <!-- PROJECT:END -->
 
@@ -58,5 +58,5 @@
 
 ### 📈 Github Stats
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zlastaneur&layout=compact&hide_border=true&theme=vue-dark)
-<img align="left" alt="Stanley Defer's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=zlastaneur&show_icons=true&hide_border=true&hide=contribs&theme=vue-dark" />
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sdefer&layout=compact&hide_border=true&theme=vue-dark)
+<img align="left" alt="Stanley Defer's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Sdefer&show_icons=true&hide_border=true&hide=contribs&theme=vue-dark" />
